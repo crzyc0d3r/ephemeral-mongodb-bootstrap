@@ -13,7 +13,9 @@ python -B bootstrap.py
 python -B -m unittest discover -s tests -v
 ```
 
-To intentionally create a real temporary cloud cluster:
+### Optional live cluster
+
+The following command creates a real temporary Atlas cluster and saves credentials locally.
 
 ```powershell
 python -B bootstrap.py --live --cluster-name MyDevelopmentCluster --state .local/cluster.secret.json
@@ -30,17 +32,7 @@ Live creation uses MongoDB's cloud API and its terms. It saves the returned URI,
 
 ## Data flow
 
-```mermaid
-flowchart LR
-    M{Explicit live flag?} -->|no| F[In-memory Atlas transport]
-    M -->|yes| A[Atlas preview create API]
-    A --> S[Exclusive private local state]
-    F --> P[Bounded active-status polling]
-    S --> P
-    P --> D[Optional fresh development DB]
-    D --> R[Insert one owned record and read it back]
-    R --> O[Redacted JSON result]
-```
+![Ephemeral MongoDB Bootstrap workflow from Explicit live flag? to Redacted JSON result](docs/architecture.svg)
 
 ## Code map
 
