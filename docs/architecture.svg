@@ -1,49 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="531" height="946" viewBox="0 0 531 946" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="906" height="1185" viewBox="0 0 906 1185" role="img" aria-labelledby="title description">
   <title id="title">Ephemeral MongoDB Bootstrap workflow from Explicit live flag? to Redacted JSON result</title>
   <desc id="description">Explicit live flag? → In-memory Atlas transport (no). Explicit live flag? → Atlas preview create API (yes). Atlas preview create API → Exclusive private local state. In-memory Atlas transport → Bounded active-status polling. Exclusive private local state → Bounded active-status polling. Bounded active-status polling → Optional fresh development DB. Optional fresh development DB → Insert one owned record and read it back. Insert one owned record and read it back → Redacted JSON result.</desc>
   <style>
-    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
-    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
-    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
-    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
-    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
-    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
-    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
-    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
-    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
-    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
-    @media(prefers-color-scheme:dark){
-      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
-      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
-    }
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #213a5b; }
   </style>
-  <defs>
-    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
-    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
-    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
-    <g id="i-send" class="glyph"><path d="M3 20 44 5 30 44l-9-16ZM21 28 44 5M21 28l-4 12 9-5"/></g>
-    <g id="i-split" class="glyph"><path d="M5 24h9q9 0 11-8t11-7h7l-6-6m6 6-6 6M14 24q9 0 11 8t11 7h7l-6-6m6 6-6 6"/></g>
-    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
-  </defs>
-  <rect x="1" y="1" width="529" height="944" rx="22" class="page"/>
-  <g transform="translate(26 26)">
-    <g class="red"><path d="M187.12,68.25 C180.38,109.91 168.78,181.56 161.13,228.85" class="edge-bg"/><path d="M187.12,68.25 C180.38,109.91 168.78,181.56 161.13,228.85" class="edge"/><polygon class="arrow" points="164.72,229.21 159.52,238.81 157.61,228.06"/></g>
-    <g class="green"><path d="M224.24,68.29 C244.81,89.87 271.82,118.2 294.07,141.54" class="edge-bg"/><path d="M224.24,68.29 C244.81,89.87 271.82,118.2 294.07,141.54" class="edge"/><polygon class="arrow" points="296.39,138.75 300.89,148.69 291.17,143.72"/></g>
-    <g class="gray"><path d="M335.14,220.32 C334.84,248.07 334.4,288.04 334.06,319.84" class="edge-bg"/><path d="M335.14,220.32 C334.84,248.07 334.4,288.04 334.06,319.84" class="edge"/><polygon class="arrow" points="337.66,319.61 333.95,329.87 330.45,319.53"/></g>
-    <g class="gray"><path d="M156.74,311.27 C160.15,346.34 165.56,402.02 169.51,442.71" class="edge-bg"/><path d="M156.74,311.27 C160.15,346.34 165.56,402.02 169.51,442.71" class="edge"/><polygon class="arrow" points="173.08,442.17 170.49,452.77 165.91,442.87"/></g>
-    <g class="gray"><path d="M284.5,410.28 C268.78,422.25 251.19,435.63 234.76,448.13" class="edge-bg"/><path d="M284.5,410.28 C268.78,422.25 251.19,435.63 234.76,448.13" class="edge"/><polygon class="arrow" points="237.13,450.87 226.75,454.23 232.76,445.13"/></g>
-    <g class="gray"><path d="M174.5,533.29 C174.5,543.52 174.5,554.8 174.5,565.68" class="edge-bg"/><path d="M174.5,533.29 C174.5,543.52 174.5,554.8 174.5,565.68" class="edge"/><polygon class="arrow" points="178.11,565.39 174.5,575.69 170.9,565.39"/></g>
-    <g class="gray"><path d="M174.5,656.29 C174.5,666.53 174.5,677.81 174.5,688.68" class="edge-bg"/><path d="M174.5,656.29 C174.5,666.53 174.5,677.81 174.5,688.68" class="edge"/><polygon class="arrow" points="178.11,688.39 174.5,698.69 170.9,688.39"/></g>
-    <g class="gray"><path d="M174.5,779.34 C174.5,789.55 174.5,800.75 174.5,811.44" class="edge-bg"/><path d="M174.5,779.34 C174.5,789.55 174.5,800.75 174.5,811.44" class="edge"/><polygon class="arrow" points="178.11,811.34 174.5,821.64 170.9,811.34"/></g>
-    <g class="amber"><rect class="node" x="82.5" y="0" width="220" height="68" rx="14"/><circle class="well" cx="113.5" cy="34" r="20"/><use xlink:href="#i-split" transform="translate(100.3,20.8) scale(.55)"/><text x="213.5" y="40" class="main">Explicit live flag?</text></g>
-    <g class="blue"><rect class="node" x="0" y="242.99" width="307" height="68" rx="14"/><circle class="well" cx="31" cy="276.99" r="20"/><use xlink:href="#i-send" transform="translate(17.8,263.79) scale(.55)"/><text x="174.5" y="282.99" class="main">In-memory Atlas transport</text></g>
-    <g class="blue"><rect class="node" x="192.5" y="152" width="286" height="68" rx="14"/><circle class="well" cx="223.5" cy="186" r="20"/><use xlink:href="#i-send" transform="translate(210.3,172.8) scale(.55)"/><text x="356.5" y="192" class="main">Atlas preview create API</text></g>
-    <g class="blue"><rect class="node" x="200.5" y="333.99" width="266" height="76" rx="14"/><circle class="well" cx="231.5" cy="371.99" r="20"/><use xlink:href="#i-stack" transform="translate(218.3,358.79) scale(.55)"/><text x="354.5" y="366.49" class="main">Exclusive private local</text><text x="354.5" y="389.49" class="main">state</text></g>
-    <g class="green"><rect class="node" x="39.5" y="457" width="270" height="76" rx="14"/><circle class="well" cx="70.5" cy="495" r="20"/><use xlink:href="#i-scale" transform="translate(57.3,481.8) scale(.55)"/><text x="195.5" y="489.5" class="main">Bounded active-status</text><text x="195.5" y="512.5" class="main">polling</text></g>
-    <g class="green"><rect class="node" x="63.5" y="580" width="222" height="76" rx="14"/><circle class="well" cx="94.5" cy="618" r="20"/><use xlink:href="#i-db" transform="translate(81.3,604.8) scale(.55)"/><text x="195.5" y="612.5" class="main">Optional fresh</text><text x="195.5" y="635.5" class="main">development DB</text></g>
-    <g class="green"><rect class="node" x="30" y="703" width="289" height="76" rx="14"/><circle class="well" cx="61" cy="741" r="20"/><use xlink:href="#i-db" transform="translate(47.8,727.8) scale(.55)"/><text x="195.5" y="735.5" class="main">Insert one owned record</text><text x="195.5" y="758.5" class="main">and read it back</text></g>
-    <g class="ink"><rect class="node" x="42.5" y="826" width="264" height="68" rx="14"/><circle class="well" cx="73.5" cy="860" r="20"/><use xlink:href="#i-check" transform="translate(60.3,846.8) scale(.55)"/><text x="195.5" y="866" class="main">Redacted JSON result</text></g>
-    <g class="red"><rect class="pill" x="187.37" y="95" width="43" height="30" rx="10"/><text x="208.87" y="115.6" class="badge">no</text></g>
-    <g class="green"><rect class="pill" x="285.01" y="95" width="48" height="30" rx="10"/><text x="309.01" y="115.6" class="badge">yes</text></g>
+  <rect x="1" y="1" width="904" height="1183" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+    <g transform="translate(31 29)">
+  <g color="#ffad79"><path d="M329.33,74.39 C317.47,119.8 297.05,230.28 283.59,325.45" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M329.33,74.39 C317.47,119.8 297.05,230.28 283.59,325.45"/><polygon points="289.91,325.84 280.76,336.3 277.39,324.59" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M394.66,74.44 C430.87,97.96 478.4,128.84 517.56,154.28" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M394.66,74.44 C430.87,97.96 478.4,128.84 517.56,154.28"/><polygon points="521.65,151.24 529.57,162.07 512.46,156.65" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M589.85,316.15 C589.32,346.4 588.54,389.96 587.95,424.63" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M589.85,316.15 C589.32,346.4 588.54,389.96 587.95,424.63"/><polygon points="594.28,424.37 587.75,435.56 581.59,424.29" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#8eb5ff"><path d="M275.86,415.28 C281.86,453.51 291.39,514.2 298.34,558.55" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M275.86,415.28 C281.86,453.51 291.39,514.2 298.34,558.55"/><polygon points="304.62,557.97 300.06,569.52 292,558.73" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#8eb5ff"><path d="M500.72,523.21V529.84Q500.72,543.84 486.72,543.84H427.18Q413.18,543.84 413.18,557.84V564.46" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M500.72,523.21V529.84Q500.72,543.84 486.72,543.84H427.18Q413.18,543.84 413.18,557.84V564.46"/><polygon points="406.78,562.96 413.18,574.96 419.58,562.96" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#8eb5ff"><path d="M307.12,733.29 C307.12,744.44 307.12,756.73 307.12,768.59" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M307.12,733.29 C307.12,744.44 307.12,756.73 307.12,768.59"/><polygon points="313.47,768.28 307.12,779.5 300.78,768.28" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M307.12,867.36 C307.12,878.52 307.12,890.81 307.12,902.66" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M307.12,867.36 C307.12,878.52 307.12,890.81 307.12,902.66"/><polygon points="313.47,902.35 307.12,913.57 300.78,902.35" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#57e0cb"><path d="M307.12,1001.48 C307.12,1012.61 307.12,1024.82 307.12,1036.47" stroke="#101b2a" stroke-width="6.5" fill="none"/><path class="line" d="M307.12,1001.48 C307.12,1012.61 307.12,1024.82 307.12,1036.47"/><polygon points="313.47,1036.36 307.12,1047.59 300.78,1036.36" fill="currentColor" stroke="currentColor" stroke-width=".7" stroke-linejoin="round"/></g>
+  <g color="#ffad79"><rect x="145.2" y="0" width="387.2" height="74.12" rx="15" fill="#35282a" stroke="#b9734e" stroke-width="1.7"/><text x="338.8" y="44.32" class="main" font-size="22">Explicit live flag?</text></g>
+  <g color="#8eb5ff"><rect x="0" y="340.86" width="540.32" height="74.12" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="270.16" y="385.18" class="main" font-size="22">In-memory Atlas transport</text></g>
+  <g color="#57e0cb"><text x="590.48" y="207.82" class="hero" font-size="26">Atlas preview create API</text><g transform="translate(479.48 235.8) scale(0.9250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40H80C118 40 120 12 152 12H188M81 40C118 40 120 68 152 68H188" stroke-width="4"/><path d="M80 40H188" stroke-dasharray="4 5"/><circle cx="81" cy="40" r="10" fill="#101b2a"/><circle cx="81" cy="40" r="5" fill="currentColor" stroke="none"/><rect x="188" y="5" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/><rect x="188" y="33" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/><rect x="188" y="61" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/></g></g></g>
+  <g color="#8eb5ff"><rect x="352.88" y="440.05" width="468.16" height="82.84" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="586.96" y="488.73" class="main" font-size="22">Exclusive private local state</text></g>
+  <g color="#8eb5ff"><text x="307.12" y="620.63" class="hero" font-size="26">Bounded active-status polling</text><g transform="translate(196.12 652.97) scale(0.9250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="93" cy="40" r="34" fill="#57e0cb" stroke="#57e0cb" fill-opacity=".15" stroke-width="3"/><circle cx="147" cy="40" r="34" fill="#8eb5ff" stroke="#8eb5ff" fill-opacity=".15" stroke-width="3"/><circle cx="85" cy="28" r="4" fill="currentColor" stroke="none"/><circle cx="96" cy="51" r="4" fill="currentColor" stroke="none"/><circle cx="155" cy="48" r="4" fill="currentColor" stroke="none"/><circle cx="151" cy="26" r="4" fill="currentColor" stroke="none"/></g></g></g>
+  <g color="#57e0cb"><rect x="111.76" y="784.2" width="390.72" height="82.84" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="307.12" y="832.88" class="main" font-size="22">Optional fresh development DB</text></g>
+  <g color="#57e0cb"><rect x="52.8" y="918.27" width="508.64" height="82.84" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="307.12" y="966.95" class="main" font-size="22">Insert one owned record and read it back</text></g>
+  <g color="#dae8fa"><rect x="74.8" y="1052.34" width="464.64" height="74.12" rx="37.06" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(93.3 1073.9) scale(0.775)" stroke="#3e71bf" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="326.12" y="1096.99" class="inverse" font-size="23">Redacted JSON result</text></g>
+  <g color="#ffad79"><rect x="329.77" y="103.55" width="75.68" height="32.7" rx="8" fill="#101b2a"/><text x="367.61" y="125.9" class="label" font-size="17.5">no</text></g>
+  <g color="#57e0cb"><rect x="501.62" y="103.55" width="84.48" height="32.7" rx="8" fill="#101b2a"/><text x="543.86" y="125.9" class="label" font-size="17.5">yes</text></g>
   </g>
 </svg>
